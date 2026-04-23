@@ -1,1 +1,1 @@
-Welcome to the NAVFIT wiki!
+Welcome to the NAVFIT26 wiki!
